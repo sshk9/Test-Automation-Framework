@@ -1,0 +1,17 @@
+[
+    {
+        "title": "Hello World",
+        "body": "This is my first post",
+        "userId": 1
+    },
+    {
+        "title": "Second Post",
+        "body": "This is another post",
+        "userId": 2
+    },
+    {
+        "title": "Third Post",
+        "body": "Yet another post",
+        "userId": 3
+    }
+]

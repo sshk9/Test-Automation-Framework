@@ -1,0 +1,11 @@
+[
+    {
+        "body": "Missing title field",
+        "userId": 1
+    },
+    {
+        "title": "Missing body field",
+        "userId": 2
+    },
+    {}
+]
